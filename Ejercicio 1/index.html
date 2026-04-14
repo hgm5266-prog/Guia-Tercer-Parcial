@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registro Academico</title>
+</head>
+<body>
+    <h2>Entrada de Datos</h2>
+    <input type="text" id="nombre" placeholder="Nombre">
+    <input type="number" id="n1" placeholder="Nota 1">
+    <input type="number" id="n2" placeholder="Nota 2">
+    <input type="number" id="n3" placeholder="Nota 3">
+    <button onclick="registrar()">Registrar</button>
+
+    <hr>
+
+    <table border="1" id="tabla">
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Promedio</th>
+                <th>Estado</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <hr>
+
+    <h3>Estadísticas</h3>
+    <p>Promedio Grupal: <span id="promG">0</span></p>
+    <p>Mejor Estudiante: <span id="mejor">--</span></p>
+    <p>Peor Estudiante: <span id="peor">--</span></p>
+    <p>Aprobados: <span id="aprob">0</span> | Reprobados: <span id="repr">0</span></p>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

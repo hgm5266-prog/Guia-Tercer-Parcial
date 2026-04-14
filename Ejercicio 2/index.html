@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Planilla Simple</title>
+</head>
+<body>
+    <h2>Registro de Empleados</h2>
+    <input type="text" id="nombre" placeholder="Nombre del empleado">
+    <input type="number" id="pagoHora" placeholder="Salario por hora">
+    <input type="number" id="horas" placeholder="Horas trabajadas">
+    <button onclick="registrarEmpleado()">Calcular y Registrar</button>
+
+    <hr>
+
+    <table border="1" id="tablaPlanilla">
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Horas Trab.</th>
+                <th>H. Extra</th>
+                <th>Salario Final</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <hr>
+
+    <h3>Estadísticas de Planilla</h3>
+    <p>Total Pagado en Planilla: L. <span id="totalPlanilla">0.00</span></p>
+    <p>Empleado con Mayor Salario: <span id="mayorSalario">--</span></p>
+    <p>Empleado con Menor Salario: <span id="menorSalario">--</span></p>
+
+    <script src="renderer.js"></script>
+</body>
+</html>
