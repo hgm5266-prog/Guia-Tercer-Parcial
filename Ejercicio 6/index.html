@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Control Medico</title>
+</head>
+<body>
+    <h2>Registro de Pacientes</h2>
+    <input type="text" id="nombre" placeholder="Nombre del paciente">
+    <input type="number" id="edad" placeholder="Edad">
+    
+    <select id="tipoConsulta">
+        <option value="General">General (L. 400)</option>
+        <option value="Especialista">Especialista (L. 800)</option>
+        <option value="Urgencia">Urgencia (L. 1200)</option>
+    </select>
+
+    <button onclick="registrarPaciente()">Registrar Paciente</button>
+
+    <hr>
+
+    <table border="1" id="tablaPacientes">
+        <thead>
+            <tr>
+                <th>Paciente</th>
+                <th>Edad</th>
+                <th>Tipo</th>
+                <th>Costo Base</th>
+                <th>Descuento (3ra Edad)</th>
+                <th>Total a Pagar</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <hr>
+
+    <h3>Resumen de Clínica</h3>
+    <p>Pacientes Atendidos: <span id="totalPacientes">0</span></p>
+    <p>Total Recaudado: L. <span id="totalRecaudado">0.00</span></p>
+    <p>Consultas por Tipo: 
+        General: <span id="countGen">0</span> | 
+        Especialista: <span id="countEsp">0</span> | 
+        Urgencia: <span id="countUrg">0</span>
+    </p>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

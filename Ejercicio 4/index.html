@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alquiler de Habitaciones</title>
+</head>
+<body>
+    <h2>Registro de Huéspedes</h2>
+    <input type="text" id="nombre" placeholder="Nombre del cliente">
+    
+    <select id="tipoHabitacion">
+        <option value="Sencilla">Sencilla (L. 500)</option>
+        <option value="Doble">Doble (L. 800)</option>
+        <option value="Suite">Suite (L. 1500)</option>
+    </select>
+
+    <input type="number" id="dias" placeholder="Días de estadía">
+    <button onclick="registrarAlquiler()">Registrar Alquiler</button>
+
+    <hr>
+
+    <table border="1" id="tablaAlquiler">
+        <thead>
+            <tr>
+                <th>Cliente</th>
+                <th>Tipo</th>
+                <th>Días</th>
+                <th>Subtotal</th>
+                <th>Impuesto (15%)</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <hr>
+
+    <h3>Resumen de Operaciones</h3>
+    <p>Total de Clientes: <span id="totalClientes">0</span></p>
+    <p>Total Recaudado: L. <span id="totalRecaudado">0.00</span></p>
+    <p>Habitación más solicitada: <span id="habitacionTop">--</span></p>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

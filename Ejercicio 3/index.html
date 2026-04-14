@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inventario</title>
+</head>
+<body>
+    <h2>Registro de Inventario</h2>
+    <input type="text" id="nombre" placeholder="Nombre del producto">
+    <input type="text" id="categoria" placeholder="Categoría">
+    <input type="number" id="pCompra" placeholder="Precio Compra">
+    <input type="number" id="pVenta" placeholder="Precio Venta">
+    <input type="number" id="cantidad" placeholder="Cantidad">
+    <button onclick="registrarProducto()">Registrar Producto</button>
+
+    <hr>
+
+    <table border="1" id="tablaInventario">
+        <thead>
+            <tr>
+                <th>Producto</th>
+                <th>Categoría</th>
+                <th>Cantidad</th>
+                <th>Valor Total</th>
+                <th>Ganancia Potencial</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <hr>
+
+    <h3>Resumen de Inventario</h3>
+    <p>Valor Total del Inventario: L. <span id="valorTotalInv">0.00</span></p>
+    <p>Ganancia Total Potencial: L. <span id="gananciaTotal">0.00</span></p>
+    <p>Producto con Mayor Valor: <span id="mayorValorProd">--</span></p>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

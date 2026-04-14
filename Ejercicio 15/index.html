@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Control de Produccion</title>
+</head>
+<body>
+    <h2>Registro de Producción por Empleado</h2>
+    <input type="text" id="empleado" placeholder="Nombre del empleado">
+    <input type="number" id="unidades" placeholder="Unidades producidas">
+    <input type="number" id="pagoUnidad" placeholder="Pago por unidad (L.)">
+    <button onclick="registrarProduccion()">Registrar Producción</button>
+
+    <hr>
+
+    <table border="1" id="tablaProduccion">
+        <thead>
+            <tr>
+                <th>Empleado</th>
+                <th>Unidades</th>
+                <th>Pago u.</th>
+                <th>Bono</th>
+                <th>Total a Pagar</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <hr>
+
+    <h3>Estadísticas de Producción</h3>
+    <p>Total Pagado en Planilla: L. <span id="totalNomina">0.00</span></p>
+    <p>Promedio de Producción: <span id="promedioProd">0.00</span> unidades</p>
+    <p>Mayor Producción: <span id="maxProd">--</span></p>
+    <p>Menor Producción: <span id="minProd">--</span></p>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

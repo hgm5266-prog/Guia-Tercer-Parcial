@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Control de Paga</title>
+</head>
+<body>
+    <h2>Registro de Pagos</h2>
+    <input type="text" id="estudiante" placeholder="Nombre del estudiante">
+    <input type="number" id="mensualidad" placeholder="Mensualidad base">
+    <input type="number" id="recargo" placeholder="Recargos (Mora)">
+    <input type="number" id="descuento" placeholder="Descuento (Beca)">
+    <button onclick="registrarPago()">Registrar Pago</button>
+
+    <hr>
+
+    <table border="1" id="tablaPagos">
+        <thead>
+            <tr>
+                <th>Estudiante</th>
+                <th>Mensualidad</th>
+                <th>Recargo (+)</th>
+                <th>Descuento (-)</th>
+                <th>Total a Pagar</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <hr>
+
+    <h3>Resumen Financiero</h3>
+    <p>Total Recaudado: L. <span id="totalRecaudado">0.00</span></p>
+    <p>Total Descuentos Otorgados: L. <span id="totalDescuentos">0.00</span></p>
+    <p>Pago más alto: <span id="pagoMax">--</span></p>
+    <p>Pago más bajo: <span id="pagoMin">--</span></p>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

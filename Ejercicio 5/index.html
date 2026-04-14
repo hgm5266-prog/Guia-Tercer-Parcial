@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Factura Energia Electrica</title>
+</head>
+<body>
+    <h2>Registro de Consumo Eléctrico</h2>
+    <input type="text" id="nombre" placeholder="Nombre del cliente">
+    <input type="number" id="consumo" placeholder="Consumo (kWh)">
+    <button onclick="registrarConsumo()">Generar Factura</button>
+
+    <hr>
+
+    <table border="1" id="tablaEnergia">
+        <thead>
+            <tr>
+                <th>Cliente</th>
+                <th>Consumo (kWh)</th>
+                <th>Subtotal</th>
+                <th>ISV (15%)</th>
+                <th>Total a Pagar</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <hr>
+
+    <h3>Resumen de Facturación</h3>
+    <p>Total Facturado: L. <span id="totalFacturado">0.00</span></p>
+    <p>Consumo Promedio: <span id="promedioConsumo">0</span> kWh</p>
+    <p>Mayor Consumo: <span id="mayorConsumo">--</span></p>
+    <p>Menor Consumo: <span id="menorConsumo">--</span></p>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

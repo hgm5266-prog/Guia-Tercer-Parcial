@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Venta de Repuestos</title>
+</head>
+<body>
+    <h2>Registro de Ventas de Repuestos</h2>
+    <input type="text" id="repuesto" placeholder="Nombre del repuesto">
+    <input type="number" id="precio" placeholder="Precio Unitario">
+    <input type="number" id="cantidad" placeholder="Cantidad">
+    
+    <select id="tipoCliente">
+        <option value="Minorista">Minorista (Sin Descuento)</option>
+        <option value="Taller">Taller (10% Desc.)</option>
+        <option value="Distribuidor">Distribuidor (20% Desc.)</option>
+    </select>
+
+    <button onclick="registrarVenta()">Registrar Venta</button>
+
+    <hr>
+
+    <table border="1" id="tablaVentas">
+        <thead>
+            <tr>
+                <th>Repuesto</th>
+                <th>Cliente</th>
+                <th>Cant.</th>
+                <th>Precio U.</th>
+                <th>Descuento</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <hr>
+
+    <h3>Resumen de Ventas</h3>
+    <p>Total Neto Vendido: L. <span id="totalVendido">0.00</span></p>
+    <p>Total Descuentos Aplicados: L. <span id="totalDescuentos">0.00</span></p>
+    <p>Repuesto con mayor ingreso: <span id="repuestoTop">--</span></p>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pedidos Restaurante</title>
+</head>
+<body>
+    <h2>Registro de Pedidos</h2>
+    <input type="text" id="cliente" placeholder="Nombre del cliente">
+    <input type="text" id="producto" placeholder="Producto (Ej: Hamburguesa)">
+    <input type="number" id="cantidad" placeholder="Cantidad">
+    <input type="number" id="precio" placeholder="Precio Unitario">
+    <button onclick="registrarPedido()">Registrar Pedido</button>
+
+    <hr>
+
+    <table border="1" id="tablaPedidos">
+        <thead>
+            <tr>
+                <th>Cliente</th>
+                <th>Producto</th>
+                <th>Cant.</th>
+                <th>Subtotal</th>
+                <th>Descuento</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <hr>
+
+    <h3>Resumen de Ventas</h3>
+    <p>Total Vendido: L. <span id="totalVendido">0.00</span></p>
+    <p>Producto más solicitado: <span id="productoTop">--</span></p>
+    <p>Cliente con mayor compra: <span id="clienteTop">--</span></p>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

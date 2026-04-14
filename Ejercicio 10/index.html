@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sistema Universitario</title>
+</head>
+<body>
+    <h2>Registro de Matrícula</h2>
+    <input type="text" id="estudiante" placeholder="Nombre del estudiante">
+    
+    <select id="carrera">
+        <option value="Ingeniería en Sistemas">Ingeniería en Sistemas</option>
+        <option value="Administración de Empresas">Administración de Empresas</option>
+        <option value="Derecho">Derecho</option>
+        <option value="Medicina">Medicina</option>
+    </select>
+
+    <input type="number" id="clases" placeholder="Cantidad de clases">
+    <input type="number" id="costoClase" placeholder="Costo por clase">
+    <button onclick="registrarMatricula()">Matricular Estudiante</button>
+
+    <hr>
+
+    <table border="1" id="tablaMatricula">
+        <thead>
+            <tr>
+                <th>Estudiante</th>
+                <th>Carrera</th>
+                <th>Clases</th>
+                <th>Subtotal</th>
+                <th>Descuento</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <hr>
+
+    <h3>Resumen de Matrícula</h3>
+    <p>Total Estudiantes: <span id="totalEst">0</span></p>
+    <p>Total Recaudado: L. <span id="totalRec">0.00</span></p>
+    <p>Carrera con más estudiantes: <span id="carreraTop">--</span></p>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

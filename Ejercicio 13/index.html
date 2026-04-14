@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Comision por Vendedor</title>
+</head>
+<body>
+    <h2>Registro de Ventas y Comisiones</h2>
+    <input type="text" id="vendedor" placeholder="Nombre del vendedor">
+    <input type="number" id="monto" placeholder="Monto Vendido (L.)">
+    <input type="number" id="porcentaje" placeholder="% de Comisión (Ej: 10)">
+    <button onclick="registrarVenta()">Registrar Venta</button>
+
+    <hr>
+
+    <table border="1" id="tablaComisiones">
+        <thead>
+            <tr>
+                <th>Vendedor</th>
+                <th>Monto Vendido</th>
+                <th>Comisión (%)</th>
+                <th>Pago Comisión</th>
+                <th>Total a Recibir</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <hr>
+
+    <h3>Resumen de Desempeño</h3>
+    <p>Total Vendido Global: L. <span id="totalVentaGlobal">0.00</span></p>
+    <p>Total Comisiones Pagadas: L. <span id="totalComisiones">0.00</span></p>
+    <p>Vendedor con Mayor Venta: <span id="vendedorMax">--</span></p>
+    <p>Vendedor con Menor Venta: <span id="vendedorMin">--</span></p>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

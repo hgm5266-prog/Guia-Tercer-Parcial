@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sistema Bibliotecario</title>
+</head>
+<body>
+    <h2>Registro de Préstamos y Multas</h2>
+    <input type="text" id="estudiante" placeholder="Nombre del estudiante">
+    <input type="text" id="libro" placeholder="Título del libro">
+    <input type="number" id="dias" placeholder="Días de préstamo">
+    <input type="number" id="diasRetraso" placeholder="Días de retraso (opcional)">
+    <button onclick="registrarPrestamo()">Registrar Préstamo</button>
+
+    <hr>
+
+    <table border="1" id="tablaBiblioteca">
+        <thead>
+            <tr>
+                <th>Estudiante</th>
+                <th>Libro</th>
+                <th>Días</th>
+                <th>Retraso</th>
+                <th>Multa Total</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <hr>
+
+    <h3>Resumen de Biblioteca</h3>
+    <p>Total de Préstamos: <span id="totalPrestamos">0</span></p>
+    <p>Total Recaudado en Multas: L. <span id="totalMultas">0.00</span></p>
+    <p>Libro más solicitado: <span id="libroTop">--</span></p>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

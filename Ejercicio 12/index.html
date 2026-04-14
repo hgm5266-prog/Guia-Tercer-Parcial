@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sistema de Encomiendas</title>
+</head>
+<body>
+    <h2>Registro de Encomiendas</h2>
+    <input type="text" id="remitente" placeholder="Nombre del remitente">
+    <input type="text" id="destino" placeholder="Ciudad de destino">
+    <input type="number" id="peso" placeholder="Peso en Libras (lb)">
+    
+    <select id="tipoEnvio">
+        <option value="Estandar">Estándar (L. 15 por lb)</option>
+        <option value="Express">Express (L. 25 por lb + Recargo L. 100)</option>
+    </select>
+
+    <button onclick="registrarEncomienda()">Registrar Envío</button>
+
+    <hr>
+
+    <table border="1" id="tablaEncomiendas">
+        <thead>
+            <tr>
+                <th>Remitente</th>
+                <th>Destino</th>
+                <th>Peso (lb)</th>
+                <th>Tipo</th>
+                <th>Costo Total</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <hr>
+
+    <h3>Resumen de Operaciones</h3>
+    <p>Total Envíos Realizados: <span id="totalEnvios">0</span></p>
+    <p>Total Recaudado: L. <span id="totalRecaudado">0.00</span></p>
+    <p>Tipo de Envío más utilizado: <span id="tipoTop">--</span></p>
+    <p>Envío más costoso: <span id="envioCaro">--</span></p>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Control Tecnico</title>
+</head>
+<body>
+    <h2>Registro de Servicios Técnicos</h2>
+    <input type="text" id="cliente" placeholder="Nombre del cliente">
+    
+    <select id="tipoServicio">
+        <option value="Mantenimiento">Mantenimiento Preventivo</option>
+        <option value="Reparación">Reparación de Hardware</option>
+        <option value="Software">Instalación de Software</option>
+        <option value="Redes">Configuración de Redes</option>
+    </select>
+
+    <input type="number" id="costoBase" placeholder="Costo base (L.)">
+    <input type="number" id="recargoUrgencia" placeholder="Recargo Urgencia (L.)">
+    <button onclick="registrarServicio()">Registrar Servicio</button>
+
+    <hr>
+
+    <table border="1" id="tablaServicios">
+        <thead>
+            <tr>
+                <th>Cliente</th>
+                <th>Servicio</th>
+                <th>Costo Base</th>
+                <th>Recargo</th>
+                <th>Total a Pagar</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <hr>
+
+    <h3>Resumen de Operaciones</h3>
+    <p>Total de Servicios: <span id="totalServicios">0</span></p>
+    <p>Total Recaudado: L. <span id="totalRecaudado">0.00</span></p>
+    <p>Servicio más solicitado: <span id="servicioTop">--</span></p>
+
+    <script src="renderer.js"></script>
+</body>
+</html>
